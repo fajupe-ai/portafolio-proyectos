@@ -2,7 +2,7 @@
 
 **Psicología organizacional · People Analytics · Employee Experience · HR Tech**
 
-Este repositorio reúne versiones demostrativas de metodologías y proyectos de consultoría: escucha de colaboradores, análisis de datos, evaluación del desempeño, integración de sistemas y bienestar organizacional.
+Este repositorio reúne versiones demostrativas de metodologías y proyectos de consultoría: escucha de colaboradores, análisis de datos, evaluación del desempeño, configuración y calidad de datos de personal y bienestar organizacional.
 
 Los casos han sido generalizados para proteger la confidencialidad. Las organizaciones, registros y cifras de las demos son ficticios; no contienen bases, instrumentos institucionales, credenciales ni resultados de clientes.
 
@@ -12,7 +12,7 @@ Los casos han sido generalizados para proteger la confidencialidad. Las organiza
 |---|---|---|
 | Dashboard de Employee Experience | Segmentación, favorabilidad, eNPS, participación y confidencialidad | [Caso de estudio](01-employee-experience.md) |
 | Evaluación de desempeño 90° | Competencias, perfiles, lógica de evaluación y reporte | [Caso de estudio](02-evaluacion-90.md) |
-| Implementación HRIS | Relevamiento, integración, mapeo, pruebas y gobierno de datos | [Caso de estudio](03-integracion-hris.md) |
+| Configuración de plantillas de personal en QuestionPro EX | Limpieza de datos, configuración de campos y plantilla, carga, revisión y pruebas piloto | [Caso de estudio](03-configuracion-plantillas-personal.md) |
 | Diagnóstico NOM-035 | Planeación, aplicación digital, análisis y acompañamiento | [Caso de estudio](04-nom035.md) |
 
 ## Demostraciones interactivas
